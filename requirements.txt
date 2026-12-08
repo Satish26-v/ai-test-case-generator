@@ -1,0 +1,4 @@
+# The offline (fixture) path has no dependencies — Python 3.10+ stdlib only.
+# Optional production integration:
+#   anthropic   # ClaudeGenerator
+#   pytest      # test runner (tests also run under unittest)
